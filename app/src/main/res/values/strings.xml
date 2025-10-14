@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Portfolio</string>
+    <string name="project_description">Project description\n</string>
+    <string name="welcome_to_my_portfolio">Welcome to My Portfolio</string>
+</resources>
